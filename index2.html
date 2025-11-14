@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Tasks</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>My Web Tasks</h2>
+        <ul>
+            <li><a href="#contact">Contact Form</a></li>
+            <li><a href="#todo">To-Do List</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Layout Using CSS Grid -->
+    <div class="grid-container">
+
+        <!-- Contact Form -->
+        <section id="contact" class="card">
+            <h3>Contact Form</h3>
+            <form id="contactForm">
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label>Message</label>
+                <textarea id="message" placeholder="Type your message"></textarea>
+
+                <button type="submit">Submit</button>
+                <p id="formMsg"></p>
+            </form>
+        </section>
+
+        <!-- To-Do List -->
+        <section id="todo" class="card">
+            <h3>To-Do List</h3>
+            <div class="todo-input">
+                <input type="text" id="taskInput" placeholder="Add a new task">
+                <button onclick="addTask()">Add</button>
+            </div>
+            <ul id="taskList"></ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
